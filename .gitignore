@@ -1,0 +1,34 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw and processed datasets
+Training Datasets/
+datasets/
+data/
+*.zip
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+
+# Generated training outputs
+runs/
+wandb/
+
+# Internal team documentation
+ENGR4170_Model_Handoff_Checklist.pdf
+
+# Local configurations
+.env
+.vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
