@@ -1,0 +1,274 @@
+{
+    "experiment_id": "P1",
+    "method": "prompt",
+    "input_resolution": 416,
+    "evaluation_split": "held_out_test",
+    "evaluation_images": 1537,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "ap_confidence_threshold": 0.001,
+    "report_confidence_threshold": 0.25,
+    "matching_iou": 0.5,
+    "nms_iou": 0.7,
+    "prompts": [
+        "person",
+        "pedestrian",
+        "rider",
+        "bicycle",
+        "motorcycle",
+        "passenger car",
+        "truck",
+        "bus",
+        "train",
+        "chair",
+        "sofa",
+        "bench",
+        "dining table",
+        "backpack",
+        "suitcase",
+        "potted plant"
+    ],
+    "overall": {
+        "precision": 0.8075079872204473,
+        "recall": 0.25363773206221774,
+        "f1": 0.3860252004581901,
+        "true_positives": 2022,
+        "false_positives": 482,
+        "false_negatives": 5950,
+        "images": 1537,
+        "map50": 0.42155868060831153,
+        "map50_95": 0.28231857332788307,
+        "ar100": 0.4450139910625248,
+        "per_class": {
+            "pedestrian": {
+                "precision": 0.8783518639633747,
+                "recall": 0.4803290414878398,
+                "f1": 0.6210404624277457,
+                "true_positives": 1343,
+                "false_positives": 186,
+                "false_negatives": 1453,
+                "ap50": 0.5928356853016664,
+                "ap50_95": 0.4046359350861312
+            },
+            "obstacle": {
+                "precision": 0.6964102564102564,
+                "recall": 0.13118238021638332,
+                "f1": 0.22077710941310358,
+                "true_positives": 679,
+                "false_positives": 296,
+                "false_negatives": 4497,
+                "ap50": 0.2502816759149567,
+                "ap50_95": 0.16000121156963498
+            }
+        }
+    },
+    "environmental": {
+        "fog": {
+            "precision": 0.7894736842105263,
+            "recall": 0.07377049180327869,
+            "f1": 0.13493253373313344,
+            "true_positives": 45,
+            "false_positives": 12,
+            "false_negatives": 565,
+            "images": 97,
+            "map50": 0.2992343486670696,
+            "map50_95": 0.16917144569062859,
+            "ar100": 0.34773783018608617,
+            "per_class": {
+                "pedestrian": {
+                    "precision": 0.8666666666666667,
+                    "recall": 0.19402985074626866,
+                    "f1": 0.3170731707317074,
+                    "true_positives": 13,
+                    "false_positives": 2,
+                    "false_negatives": 54,
+                    "ap50": 0.31844043318767296,
+                    "ap50_95": 0.16690684860623367
+                },
+                "obstacle": {
+                    "precision": 0.7619047619047619,
+                    "recall": 0.058931860036832415,
+                    "f1": 0.10940170940170942,
+                    "true_positives": 32,
+                    "false_positives": 10,
+                    "false_negatives": 511,
+                    "ap50": 0.2800282641464663,
+                    "ap50_95": 0.1714360427750235
+                }
+            }
+        },
+        "mixed": {
+            "precision": 0.8234489051094891,
+            "recall": 0.4684661302880872,
+            "f1": 0.597187758478081,
+            "true_positives": 1805,
+            "false_positives": 387,
+            "false_negatives": 2048,
+            "images": 1000,
+            "map50": 0.5925762353053561,
+            "map50_95": 0.4085365615781749,
+            "ar100": 0.6005729473477517,
+            "per_class": {
+                "pedestrian": {
+                    "precision": 0.8981949458483754,
+                    "recall": 0.6254399195575666,
+                    "f1": 0.7374036751630113,
+                    "true_positives": 1244,
+                    "false_positives": 141,
+                    "false_negatives": 745,
+                    "ap50": 0.7625483602148344,
+                    "ap50_95": 0.5333391092517565
+                },
+                "obstacle": {
+                    "precision": 0.6951672862453532,
+                    "recall": 0.3009656652360515,
+                    "f1": 0.420067390490453,
+                    "true_positives": 561,
+                    "false_positives": 246,
+                    "false_negatives": 1303,
+                    "ap50": 0.422604110395878,
+                    "ap50_95": 0.28373401390459324
+                }
+            }
+        },
+        "night": {
+            "precision": 0.6333333333333333,
+            "recall": 0.05555555555555555,
+            "f1": 0.1021505376344086,
+            "true_positives": 19,
+            "false_positives": 11,
+            "false_negatives": 323,
+            "images": 81,
+            "map50": 0.122849506734372,
+            "map50_95": 0.05927033966410446,
+            "ar100": 0.17289999999999997,
+            "per_class": {
+                "pedestrian": {
+                    "precision": 0.6923076923076923,
+                    "recall": 0.09782608695652174,
+                    "f1": 0.17142857142857143,
+                    "true_positives": 9,
+                    "false_positives": 4,
+                    "false_negatives": 83,
+                    "ap50": 0.14621535094077423,
+                    "ap50_95": 0.06874108123727701
+                },
+                "obstacle": {
+                    "precision": 0.5882352941176471,
+                    "recall": 0.04,
+                    "f1": 0.07490636704119849,
+                    "true_positives": 10,
+                    "false_positives": 7,
+                    "false_negatives": 240,
+                    "ap50": 0.09948366252796974,
+                    "ap50_95": 0.04979959809093191
+                }
+            }
+        },
+        "normal": {
+            "precision": 0.6935483870967742,
+            "recall": 0.044444444444444446,
+            "f1": 0.08353569694026228,
+            "true_positives": 86,
+            "false_positives": 38,
+            "false_negatives": 1849,
+            "images": 188,
+            "map50": 0.1328512598719215,
+            "map50_95": 0.07535622179528571,
+            "ar100": 0.17364159489159486,
+            "per_class": {
+                "pedestrian": {
+                    "precision": 0.7101449275362319,
+                    "recall": 0.1076923076923077,
+                    "f1": 0.18702290076335878,
+                    "true_positives": 49,
+                    "false_positives": 20,
+                    "false_negatives": 406,
+                    "ap50": 0.14385682232805394,
+                    "ap50_95": 0.07831049726935871
+                },
+                "obstacle": {
+                    "precision": 0.6727272727272727,
+                    "recall": 0.025,
+                    "f1": 0.04820846905537459,
+                    "true_positives": 37,
+                    "false_positives": 18,
+                    "false_negatives": 1443,
+                    "ap50": 0.12184569741578907,
+                    "ap50_95": 0.07240194632121272
+                }
+            }
+        },
+        "rain": {
+            "precision": 0.5681818181818182,
+            "recall": 0.04488330341113106,
+            "f1": 0.0831946755407654,
+            "true_positives": 25,
+            "false_positives": 19,
+            "false_negatives": 532,
+            "images": 84,
+            "map50": 0.1887723173037707,
+            "map50_95": 0.09549182431802716,
+            "ar100": 0.2621237289841941,
+            "per_class": {
+                "pedestrian": {
+                    "precision": 0.5909090909090909,
+                    "recall": 0.15476190476190477,
+                    "f1": 0.24528301886792456,
+                    "true_positives": 13,
+                    "false_positives": 9,
+                    "false_negatives": 71,
+                    "ap50": 0.17971124894790533,
+                    "ap50_95": 0.0828592003914621
+                },
+                "obstacle": {
+                    "precision": 0.5454545454545454,
+                    "recall": 0.02536997885835095,
+                    "f1": 0.048484848484848485,
+                    "true_positives": 12,
+                    "false_positives": 10,
+                    "false_negatives": 461,
+                    "ap50": 0.197833385659636,
+                    "ap50_95": 0.10812444824459218
+                }
+            }
+        },
+        "snow": {
+            "precision": 0.7368421052631579,
+            "recall": 0.06222222222222222,
+            "f1": 0.11475409836065574,
+            "true_positives": 42,
+            "false_positives": 15,
+            "false_negatives": 633,
+            "images": 87,
+            "map50": 0.21479075398805186,
+            "map50_95": 0.12809140567393965,
+            "ar100": 0.2608957110902195,
+            "per_class": {
+                "pedestrian": {
+                    "precision": 0.6,
+                    "recall": 0.13761467889908258,
+                    "f1": 0.2238805970149254,
+                    "true_positives": 15,
+                    "false_positives": 10,
+                    "false_negatives": 94,
+                    "ap50": 0.18246828407454474,
+                    "ap50_95": 0.11149943143942238
+                },
+                "obstacle": {
+                    "precision": 0.84375,
+                    "recall": 0.04770318021201413,
+                    "f1": 0.09030100334448161,
+                    "true_positives": 27,
+                    "false_positives": 5,
+                    "false_negatives": 539,
+                    "ap50": 0.24711322390155901,
+                    "ap50_95": 0.14468337990845695
+                }
+            }
+        }
+    },
+    "mean_latency_ms": 12.429429024879662,
+    "p95_latency_ms": 20.7608800381422,
+    "inference_throughput_fps": 80.45421861280404,
+    "evaluation_duration_seconds": 39.82674559997395
+}

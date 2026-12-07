@@ -1,0 +1,58 @@
+{
+    "seed": 42,
+    "development_fraction_target": 0.15,
+    "subsets": {
+        "train_50": {
+            "images": 1523,
+            "pedestrians": 2742,
+            "obstacles": 5007,
+            "conditions": {
+                "mixed": 1025,
+                "normal": 191,
+                "night": 87,
+                "rain": 40,
+                "fog": 130,
+                "snow": 50
+            }
+        },
+        "train_100": {
+            "images": 3047,
+            "pedestrians": 5488,
+            "obstacles": 10150,
+            "conditions": {
+                "mixed": 2040,
+                "fog": 265,
+                "night": 176,
+                "rain": 84,
+                "snow": 103,
+                "normal": 379
+            }
+        },
+        "dev": {
+            "images": 569,
+            "pedestrians": 991,
+            "obstacles": 2046,
+            "conditions": {
+                "mixed": 360,
+                "fog": 50,
+                "normal": 74,
+                "night": 34,
+                "rain": 25,
+                "snow": 26
+            }
+        },
+        "test": {
+            "images": 1537,
+            "pedestrians": 2796,
+            "obstacles": 5176,
+            "conditions": {
+                "mixed": 1000,
+                "fog": 97,
+                "night": 81,
+                "rain": 84,
+                "snow": 87,
+                "normal": 188
+            }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "experiment_id": "W3",
+    "evaluation_split": "development",
+    "training_duration_seconds": 411.2761014001444,
+    "peak_allocated_vram_gib": 6.484750270843506,
+    "checkpoint": "models\\trained\\W3.pt",
+    "checkpoint_size_mib": 24.58222198486328,
+    "metrics": {
+        "metrics/precision(B)": 0.7030066372577148,
+        "metrics/recall(B)": 0.5238590067286832,
+        "metrics/mAP50(B)": 0.5729551717658996,
+        "metrics/mAP50-95(B)": 0.37192409762999645,
+        "fitness": 0.37192409762999645
+    }
+}

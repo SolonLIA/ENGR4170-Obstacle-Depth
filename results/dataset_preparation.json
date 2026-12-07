@@ -1,0 +1,158 @@
+{
+    "seed": 42,
+    "dataset_version": "obstacle_v1",
+    "class_names": {
+        "0": "pedestrian",
+        "1": "obstacle"
+    },
+    "pedestrian_mapping": [
+        "pedestrian",
+        "person",
+        "rider"
+    ],
+    "obstacle_mapping": [
+        "backpack",
+        "bench",
+        "bicycle",
+        "bus",
+        "car",
+        "chair",
+        "couch",
+        "dining table",
+        "motorcycle",
+        "potted plant",
+        "suitcase",
+        "table",
+        "train",
+        "truck"
+    ],
+    "coco_train_limit": 2400,
+    "coco_val_limit": 1000,
+    "sources": {
+        "COCO_val": {
+            "original_images": 5000,
+            "crowd_images_excluded": 263,
+            "eligible_images": 4737,
+            "selected_images": 1000
+        },
+        "COCO_train": {
+            "original_images": 118287,
+            "crowd_images_excluded": 5906,
+            "invalid_bbox_images_excluded": 1,
+            "eligible_images": 112380,
+            "selected_images": 2400
+        },
+        "ACDC_val": {
+            "original_images": 406,
+            "crowd_images_excluded": 57,
+            "eligible_images": 349,
+            "selected_images": 349
+        },
+        "ACDC_ref_val": {
+            "original_images": 203,
+            "crowd_images_excluded": 15,
+            "eligible_images": 188,
+            "selected_images": 188
+        },
+        "ACDC_train": {
+            "original_images": 1600,
+            "sequence_overlap_excluded": 664,
+            "crowd_images_excluded": 173,
+            "eligible_images": 763,
+            "selected_images": 763
+        },
+        "ACDC_ref_train": {
+            "original_images": 800,
+            "sequence_overlap_excluded": 332,
+            "crowd_images_excluded": 15,
+            "eligible_images": 453,
+            "selected_images": 453
+        }
+    },
+    "summary": {
+        "val": {
+            "images": 1537,
+            "pedestrians": 2796,
+            "obstacles": 5176,
+            "negative_images": 108
+        },
+        "val_mixed": {
+            "images": 1000,
+            "pedestrians": 1989,
+            "obstacles": 1864,
+            "negative_images": 100
+        },
+        "train": {
+            "images": 3616,
+            "pedestrians": 6479,
+            "obstacles": 12196,
+            "negative_images": 261
+        },
+        "train_mixed": {
+            "images": 2400,
+            "pedestrians": 4619,
+            "obstacles": 4298,
+            "negative_images": 240
+        },
+        "val_fog": {
+            "images": 97,
+            "pedestrians": 67,
+            "obstacles": 543,
+            "negative_images": 1
+        },
+        "val_night": {
+            "images": 81,
+            "pedestrians": 92,
+            "obstacles": 250,
+            "negative_images": 6
+        },
+        "val_rain": {
+            "images": 84,
+            "pedestrians": 84,
+            "obstacles": 473
+        },
+        "val_snow": {
+            "images": 87,
+            "pedestrians": 109,
+            "obstacles": 566,
+            "negative_images": 1
+        },
+        "val_normal": {
+            "images": 188,
+            "pedestrians": 455,
+            "obstacles": 1480
+        },
+        "train_fog": {
+            "images": 315,
+            "pedestrians": 69,
+            "obstacles": 1581,
+            "negative_images": 8
+        },
+        "train_night": {
+            "images": 210,
+            "pedestrians": 354,
+            "obstacles": 968,
+            "negative_images": 9
+        },
+        "train_rain": {
+            "images": 109,
+            "pedestrians": 60,
+            "obstacles": 469,
+            "negative_images": 3
+        },
+        "train_snow": {
+            "images": 129,
+            "pedestrians": 203,
+            "obstacles": 690
+        },
+        "train_normal": {
+            "images": 453,
+            "pedestrians": 1174,
+            "obstacles": 4190,
+            "negative_images": 1
+        }
+    },
+    "hard_links": 5153,
+    "physical_copies": 0,
+    "train_val_overlap": 0
+}
