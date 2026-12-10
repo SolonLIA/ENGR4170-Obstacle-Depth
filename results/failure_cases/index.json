@@ -1,0 +1,116 @@
+[
+    {
+        "case": 1,
+        "condition": "mixed",
+        "image_id": 31,
+        "source_image": "datasets\\obstacle_v1\\images\\val\\COCO_val_26941.jpg",
+        "comparison_image": "runs/failure_cases/case_01_mixed.jpg",
+        "recovered_by_W2": 0,
+        "lost_by_W2": 5,
+        "B2": {
+            "TP": 8,
+            "FP": 2,
+            "FN": 2
+        },
+        "W2": {
+            "TP": 3,
+            "FP": 2,
+            "FN": 7
+        }
+    },
+    {
+        "case": 2,
+        "condition": "normal",
+        "image_id": 1385,
+        "source_image": "datasets\\obstacle_v1\\images\\val\\ACDC_ref_val_4842.png",
+        "comparison_image": "runs/failure_cases/case_02_normal.jpg",
+        "recovered_by_W2": 4,
+        "lost_by_W2": 0,
+        "B2": {
+            "TP": 9,
+            "FP": 1,
+            "FN": 6
+        },
+        "W2": {
+            "TP": 13,
+            "FP": 2,
+            "FN": 2
+        }
+    },
+    {
+        "case": 3,
+        "condition": "fog",
+        "image_id": 1044,
+        "source_image": "datasets\\obstacle_v1\\images\\val\\ACDC_val_44.png",
+        "comparison_image": "runs/failure_cases/case_03_fog.jpg",
+        "recovered_by_W2": 5,
+        "lost_by_W2": 0,
+        "B2": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 10
+        },
+        "W2": {
+            "TP": 6,
+            "FP": 0,
+            "FN": 5
+        }
+    },
+    {
+        "case": 4,
+        "condition": "night",
+        "image_id": 1143,
+        "source_image": "datasets\\obstacle_v1\\images\\val\\ACDC_val_158.png",
+        "comparison_image": "runs/failure_cases/case_04_night.jpg",
+        "recovered_by_W2": 3,
+        "lost_by_W2": 0,
+        "B2": {
+            "TP": 2,
+            "FP": 1,
+            "FN": 9
+        },
+        "W2": {
+            "TP": 5,
+            "FP": 1,
+            "FN": 6
+        }
+    },
+    {
+        "case": 5,
+        "condition": "rain",
+        "image_id": 1199,
+        "source_image": "datasets\\obstacle_v1\\images\\val\\ACDC_val_228.png",
+        "comparison_image": "runs/failure_cases/case_05_rain.jpg",
+        "recovered_by_W2": 4,
+        "lost_by_W2": 1,
+        "B2": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 13
+        },
+        "W2": {
+            "TP": 5,
+            "FP": 4,
+            "FN": 10
+        }
+    },
+    {
+        "case": 6,
+        "condition": "snow",
+        "image_id": 1296,
+        "source_image": "datasets\\obstacle_v1\\images\\val\\ACDC_val_346.png",
+        "comparison_image": "runs/failure_cases/case_06_snow.jpg",
+        "recovered_by_W2": 5,
+        "lost_by_W2": 0,
+        "B2": {
+            "TP": 6,
+            "FP": 0,
+            "FN": 9
+        },
+        "W2": {
+            "TP": 11,
+            "FP": 2,
+            "FN": 4
+        }
+    }
+]
