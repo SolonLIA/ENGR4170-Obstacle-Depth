@@ -6,7 +6,7 @@
 **Course:** ENGR 4170U — Deep Learning, Fall 2026  
 **Authors:** Weiqi Cheng and Temistocles Zeballos Rodriguez  
 **Instructor:** Dr. Masoud Makrehchi  
-**Status:** Final implementation and evaluation completed; presented December 7, 2026.
+**Status:** Final implementation, evaluation and presentation completed.
 
 ## Overview
 
@@ -139,13 +139,15 @@ The following commands follow the committed scripts and are intended to be run f
 
    The prompt checkpoint is saved at `models/pretrained/yolov8s-worldv2-prompt.pt`; trained checkpoints are placed under `models/trained/`.
 
-4. Run evaluation, representative error-case generation and the GUI:
+4. Run evaluation, representative error-case generation and the final export-enabled GUI:
 
    ```powershell
    python src/evaluate_experiments.py
    python src/generate_failure_cases.py
-   python src/gui.py
+   python src/gui_export.py
    ```
+
+   `src/gui_export.py` launches the final GUI with calibration, physical distance validation, persistent settings and result export. Training and held-out detection evaluation were performed on the RTX 5070 Ti desktop; webcam calibration and physical distance validation were performed using the packaged application on the workstation laptop.
 
    Scripts may regenerate result files; preserve the original committed results for comparison. The dataset preparation script requires an empty output directory. Historical training records contain paths from the original training machine.
 
