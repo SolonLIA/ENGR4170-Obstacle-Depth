@@ -1,0 +1,149 @@
+{
+    "sample_count": 6,
+    "experiment": "B2",
+    "statistics": {
+        "mae": 0.016940753395978447,
+        "rmse": 0.018552048569207138,
+        "bias": 0.005006603366997986
+    },
+    "samples": [
+        {
+            "timestamp": "2026-12-07T05:21:57.998182-05:00",
+            "experiment": "B2",
+            "frame_width": 1280,
+            "frame_height": 720,
+            "camera_height_m": 1.1,
+            "camera_pitch_deg": 30.0,
+            "fy_px": 951.2,
+            "cy_px": 356.6,
+            "confidence_threshold": 0.25,
+            "sample": 1,
+            "object_class": "obstacle",
+            "object_confidence": 0.4520936608314514,
+            "bbox": [
+                390.7161865234375,
+                265.04083251953125,
+                663.0599365234375,
+                462.989013671875
+            ],
+            "reference_m": 1.5,
+            "estimated_m": 1.492993851544056,
+            "error_m": -0.00700614845594405
+        },
+        {
+            "timestamp": "2026-12-07T05:24:31.336184-05:00",
+            "experiment": "B2",
+            "frame_width": 1280,
+            "frame_height": 720,
+            "camera_height_m": 1.1,
+            "camera_pitch_deg": 30.0,
+            "fy_px": 951.2,
+            "cy_px": 356.6,
+            "confidence_threshold": 0.25,
+            "sample": 2,
+            "object_class": "obstacle",
+            "object_confidence": 0.4693618714809418,
+            "bbox": [
+                352.90338134765625,
+                317.168701171875,
+                662.3411865234375,
+                541.1708374023438
+            ],
+            "reference_m": 1.25,
+            "estimated_m": 1.2662437022346693,
+            "error_m": 0.01624370223466931
+        },
+        {
+            "timestamp": "2026-12-07T05:25:17.666430-05:00",
+            "experiment": "B2",
+            "frame_width": 1280,
+            "frame_height": 720,
+            "camera_height_m": 1.1,
+            "camera_pitch_deg": 30.0,
+            "fy_px": 951.2,
+            "cy_px": 356.6,
+            "confidence_threshold": 0.25,
+            "sample": 3,
+            "object_class": "obstacle",
+            "object_confidence": 0.2829644978046417,
+            "bbox": [
+                425.89373779296875,
+                214.08543395996094,
+                664.4094848632812,
+                384.8359375
+            ],
+            "reference_m": 1.75,
+            "estimated_m": 1.7810309409031349,
+            "error_m": 0.03103094090313485
+        },
+        {
+            "timestamp": "2026-12-07T05:25:56.137548-05:00",
+            "experiment": "B2",
+            "frame_width": 1280,
+            "frame_height": 720,
+            "camera_height_m": 1.1,
+            "camera_pitch_deg": 30.0,
+            "fy_px": 951.2,
+            "cy_px": 356.6,
+            "confidence_threshold": 0.25,
+            "sample": 4,
+            "object_class": "obstacle",
+            "object_confidence": 0.3588428795337677,
+            "bbox": [
+                438.11627197265625,
+                177.1852264404297,
+                652.0881958007812,
+                333.15008544921875
+            ],
+            "reference_m": 2.0,
+            "estimated_m": 2.018567427151125,
+            "error_m": 0.018567427151125138
+        },
+        {
+            "timestamp": "2026-12-07T05:29:51.100159-05:00",
+            "experiment": "B2",
+            "frame_width": 1280,
+            "frame_height": 720,
+            "camera_height_m": 1.1,
+            "camera_pitch_deg": 30.0,
+            "fy_px": 951.2,
+            "cy_px": 356.6,
+            "confidence_threshold": 0.25,
+            "sample": 5,
+            "object_class": "obstacle",
+            "object_confidence": 0.2878729999065399,
+            "bbox": [
+                450.54571533203125,
+                154.55258178710938,
+                649.7437133789062,
+                301.3414306640625
+            ],
+            "reference_m": 2.2,
+            "estimated_m": 2.189464809192845,
+            "error_m": -0.01053519080715537
+        },
+        {
+            "timestamp": "2026-12-07T05:32:33.279980-05:00",
+            "experiment": "B2",
+            "frame_width": 1280,
+            "frame_height": 720,
+            "camera_height_m": 1.1,
+            "camera_pitch_deg": 30.0,
+            "fy_px": 951.2,
+            "cy_px": 356.6,
+            "confidence_threshold": 0.25,
+            "sample": 6,
+            "object_class": "obstacle",
+            "object_confidence": 0.3308652639389038,
+            "bbox": [
+                463.537841796875,
+                148.19094848632812,
+                660.2581787109375,
+                290.6867370605469
+            ],
+            "reference_m": 2.27,
+            "estimated_m": 2.251738889176158,
+            "error_m": -0.018261110823841964
+        }
+    ]
+}
